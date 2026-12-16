@@ -1,0 +1,37 @@
+{
+  "config": {
+    "nombreEmpresa": "LA BODEGA",
+    "rif": "J-00000000",
+    "direccion": "Barinas, Venezuela",
+    "tasaBCV": 0,
+    "tasaBinance": 0,
+    "tasaEuro": 0,
+    "tasaDefecto": "BINANCE",
+    "ivaPct": 0.16,
+    "diezmoActivo": false,
+    "porcentajeDiezmo": 0.1,
+    "pinAdmin": "1234",
+    "proximaFactura": 1,
+    "correoContador": "",
+    "comisionDebito": 2.5,
+    "comisionPagoMovil": 0.3,
+    "comisionFijaBs": 15,
+    "fiadoActivo": false,
+    "limiteGlobalFiado": 0,
+    "modoBlindaje": "RANGO",
+    "blindajeRango": 5,
+    "blindajeEditable": 5,
+    "correoAutoActivo": false
+  },
+  "productos": [],
+  "ventas": [],
+  "gastos": [],
+  "cuentasPorCobrar": [],
+  "movimientosFiado": [],
+  "bascula": {
+    "token": "",
+    "ultimoPeso": 0,
+    "producto": "",
+    "timestamp": ""
+  }
+}
